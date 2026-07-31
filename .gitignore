@@ -1,0 +1,41 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 数据文件（太大了，不要上传）
+*.h5
+*.pkl
+*.pt
+*.pth
+*.pkl
+*.npy
+data/
+dataset/
+
+# 模型输出
+logs/
+checkpoints/
+outputs/
+runs/
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# 系统文件
+Thumbs.db
+.DS_Store
